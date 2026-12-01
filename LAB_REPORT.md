@@ -6,10 +6,10 @@ At each milestone, copy the observed results under **Checkpoint**, then answer t
 
 ### Checkpoint 1 · Evidence
 
-- GitHub repository URL: UNAVAILABLE
+- GitHub repository URL: https://github.com/marouane-quaisse/ai53-leaf-phase2
 - Expected model version: `phase1-reference-v1`
 - Three class labels: `angular_leaf_spot`, `bean_rust`, `healthy`
-- First pushed commit SHA: UNAVAILABLE
+- First pushed commit SHA: `0d87dcab224955acde02339e35863c94be0d7784`
 
 ### Question 1 · Explanation
 
@@ -20,7 +20,7 @@ La version identifie le modèle fourni. Le SHA identifie précisément le commit
 ### Checkpoint 2 · Evidence
 
 - Final API test count after TODO 1: 7 passed
-- Local prediction JSON for `data/current/leaf-01.jpg` (confirm in the browser):
+- Browser prediction JSON for `data/current/leaf-01.jpg`:
   `{"label":"angular_leaf_spot","confidence":0.5016347169876099,"model_version":"phase1-reference-v1"}`
 
 ### Question 2 · Explanation
@@ -31,14 +31,14 @@ La version identifie le modèle fourni. Le SHA identifie précisément le commit
 
 ### Checkpoint 3 · Evidence
 
-- Local branch: UNAVAILABLE (Git repository not initialized)
-- Local commit SHA: UNAVAILABLE
+- Local branch: `main`
+- Local commit SHA: `0d87dcab224955acde02339e35863c94be0d7784`
 - Local API test count: 7 passed
-- Actions run source (`main`, `PULL REQUEST` or `UNAVAILABLE`): UNAVAILABLE
-- Actions run URL: UNAVAILABLE
-- `tests` job status: UNAVAILABLE
-- `docker-build` job status: UNAVAILABLE
-- Container smoke result or first failed CI step: UNAVAILABLE
+- Actions run source (`main`, `PULL REQUEST` or `UNAVAILABLE`): `main`
+- Actions run URL: https://github.com/marouane-quaisse/ai53-leaf-phase2/actions/runs/46650372853
+- `tests` job status: PASS
+- `docker-build` job status: PASS
+- Container smoke result or first failed CI step: PASS
 
 For the two job statuses, use `PASS`, `FAIL`, `PENDING`, `SKIPPED`, `CANCELLED` or `UNAVAILABLE`. Use `SKIPPED` when Actions shows that a job was skipped. Use `UNAVAILABLE` for missing CI evidence.
 
@@ -50,13 +50,13 @@ For the two job statuses, use `PASS`, `FAIL`, `PENDING`, `SKIPPED`, `CANCELLED` 
 
 ### Checkpoint 4 · Evidence
 
-- Mode (`RENDER` or `LOCAL`): UNAVAILABLE
-- Target URL: UNAVAILABLE
-- Tested commit SHA: UNAVAILABLE
+- Mode (`RENDER` or `LOCAL`): `LOCAL`
+- Target URL: http://127.0.0.1:8000
+- Tested commit SHA: `0d87dcab224955acde02339e35863c94be0d7784`
 - Expected model version from Checkpoint 1: `phase1-reference-v1`
-- Observed model version from `/ready` (`UNAVAILABLE` if it returned none): UNAVAILABLE
-- Smoke check result (`PASS` or `FAIL`): UNAVAILABLE
-- First error, if any: UNAVAILABLE
+- Observed model version from `/ready` (`UNAVAILABLE` if it returned none): `phase1-reference-v1`
+- Smoke check result (`PASS` or `FAIL`): PASS
+- First error, if any: none
 - Earlier Render attempt, if switching to local (URL if available and reason for switching):
 
 ### Question 4 · Explanation
